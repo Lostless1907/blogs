@@ -12,7 +12,7 @@ tags: [accuracy,naqi,sensors,jammu,srinagar,leh]
 
 author: Veer Pratap Singh(Lostless1907)
 
-draft: true
+draft: false
 
 cover: /images/posts/can-you-trust-an-aqi-reading/cover.png
 
